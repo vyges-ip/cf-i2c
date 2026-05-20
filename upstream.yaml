@@ -1,0 +1,14 @@
+schema_version: "vyges-upstream-v1"
+upstream:
+  type: "standalone"
+  repo: https://github.com/chipfoundry/CF_I2C
+  branch: main
+  commit: 0f0cc066650085e9b603d0b55cd9f8485318ce60
+  extracted_at: "2026-05-20T21:39:57Z"
+license:
+  spdx: Apache-2.0
+  file: LICENSE
+metadata_locked: false
+notes: |
+  ChipFoundry is the successor org to Efabless. CF_I2C (Original Copyright 2024 Efabless Corp.)
+  is now maintained by ChipFoundry. Apache 2.0 license preserved.
